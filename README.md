@@ -1,6 +1,8 @@
-**[Raccoon](https://raccoonai.tech) is an AI agent with a computer of its own.** Give it a job and it does the work there, then hands back the finished thing: a web app that is already live, a deck you can present, a workbook whose formulas calculate.
+I'm Aviral, co-founder and CTO at [Raccoon AI](https://raccoonai.tech).
 
-I'm its co-founder and CTO. The code is private, so this page shows the product. Every tile opens that part of it.
+Raccoon AI is a general AI agent with its own computer. You give it a task and it does the work: it builds and publishes web apps, makes slides, documents and spreadsheets, runs research, and works on your code from the terminal.
+
+Lately I've been working on our new agent runtime, getting it into production and moving existing conversations over to it, along with rewind and fork for sessions.
 
 <p>
 <a href="https://raccoonai.tech/apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-apps.dark.webp"><img src="assets/bt-apps.light.webp" width="66%" alt="Web apps. Describe an app. Watch it come alive."></picture></a>

@@ -1,21 +1,33 @@
-**[Raccoon AI](https://raccoonai.tech)** is what I build: a general AI agent you work with. It has a computer of its own, works on yours, connects to your tools, learns how you work and asks before it acts.
+**[Raccoon](https://raccoonai.tech) is an AI agent with a computer of its own.** Give it a job and it does the work there, then hands back the finished thing: a web app that is already live, a deck you can present, a workbook whose formulas calculate.
 
-[Web apps](https://raccoonai.tech/apps) · [Slides](https://raccoonai.tech/slides) · [Documents](https://raccoonai.tech/documents) · [Data and spreadsheets](https://raccoonai.tech/data) · [Design](https://raccoonai.tech/design) · [Research](https://raccoonai.tech/research) · [Cloud sessions](https://raccoonai.tech/cloud) · [Subagents](https://raccoonai.tech/subagents) · [Raccoon Terminal](https://raccoonai.tech/terminal) · [The workspace](https://raccoonai.tech/workspace)
+I'm its co-founder and CTO. The code is private, so this page shows the product. Every tile opens that part of it.
 
 <p>
-<a href="https://raccoonai.tech/apps"><img src="https://raccoonai.tech/og/apps.png" width="32.5%" alt="Web apps. Describe an app. Watch it come alive."></a>
-<a href="https://raccoonai.tech/slides"><img src="https://raccoonai.tech/og/slides.png" width="32.5%" alt="Slides. A deck you would actually present."></a>
-<a href="https://raccoonai.tech/documents"><img src="https://raccoonai.tech/og/documents.png" width="32.5%" alt="Documents. It reads everything, then writes the page you need."></a>
+<a href="https://raccoonai.tech/apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-apps.dark.webp"><img src="assets/bt-apps.light.webp" width="66%" alt="Web apps. Describe an app. Watch it come alive."></picture></a>
+<a href="https://raccoonai.tech/slides"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-slides.dark.webp"><img src="assets/bt-slides.light.webp" width="32.5%" alt="Slides. A deck you would actually present."></picture></a>
 </p>
 
 <p>
-<a href="https://raccoonai.tech/data"><img src="https://raccoonai.tech/og/data.png" width="32.5%" alt="Data and spreadsheets. Spreadsheets that actually calculate."></a>
-<a href="https://raccoonai.tech/design"><img src="https://raccoonai.tech/og/design.png" width="32.5%" alt="Design. A whole campaign, in one look."></a>
-<a href="https://raccoonai.tech/research"><img src="https://raccoonai.tech/og/research.png" width="32.5%" alt="Research. Research you can check."></a>
+<a href="https://raccoonai.tech/documents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-documents.dark.webp"><img src="assets/bt-documents.light.webp" width="32.5%" alt="Documents. It reads everything, then writes the page you need."></picture></a>
+<a href="https://raccoonai.tech/data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-data.dark.webp"><img src="assets/bt-data.light.webp" width="32.5%" alt="Data and spreadsheets. Spreadsheets that actually calculate."></picture></a>
+<a href="https://raccoonai.tech/design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-design.dark.webp"><img src="assets/bt-design.light.webp" width="32.5%" alt="Design. A whole campaign, in one look."></picture></a>
 </p>
 
 <p>
-<a href="https://raccoonai.tech/cloud"><img src="https://raccoonai.tech/og/cloud.png" width="32.5%" alt="Cloud sessions. Give your hardest job a computer of its own."></a>
-<a href="https://raccoonai.tech/subagents"><img src="https://raccoonai.tech/og/subagents.png" width="32.5%" alt="Subagents. Big jobs get a whole team."></a>
-<a href="https://raccoonai.tech/terminal"><img src="https://raccoonai.tech/og/terminal.png" width="32.5%" alt="Raccoon Terminal. Your repo, your tools, your agent."></a>
+<a href="https://raccoonai.tech/cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-cloud.dark.webp"><img src="assets/bt-cloud.light.webp" width="32.5%" alt="Cloud sessions. Give your hardest job a computer of its own."></picture></a>
+<a href="https://raccoonai.tech/terminal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-terminal.dark.webp"><img src="assets/bt-terminal.light.webp" width="66%" alt="Raccoon Terminal. Your repo, your tools, your agent."></picture></a>
 </p>
+
+<p>
+<a href="https://raccoonai.tech/research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-research.dark.webp"><img src="assets/bt-research.light.webp" width="32.5%" alt="Research. Research you can check."></picture></a>
+<a href="https://raccoonai.tech/subagents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-subagents.dark.webp"><img src="assets/bt-subagents.light.webp" width="32.5%" alt="Subagents. Big jobs get a whole team."></picture></a>
+<a href="https://raccoonai.tech/workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-workspace.dark.webp"><img src="assets/bt-workspace.light.webp" width="32.5%" alt="The workspace. Everything it makes, open beside the conversation."></picture></a>
+</p>
+
+I have merged more than 400 pull requests into Raccoon since January 2025. My part includes the first agent engine, the tools that make slides, documents and spreadsheets, the connectors, and the move to Google Cloud.
+
+Try it at [raccoonai.tech](https://raccoonai.tech), or from a terminal:
+
+```sh
+curl -fsSL https://raccoonai.tech/install.sh | sh
+```

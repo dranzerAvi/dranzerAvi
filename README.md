@@ -1,8 +1,8 @@
 I'm Aviral, co-founder and CTO at [Raccoon AI](https://raccoonai.tech).
 
-Raccoon AI is a general AI agent with its own computer. You give it a task and it does the work: it builds and publishes web apps, makes slides, documents and spreadsheets, runs research, and works on your code from the terminal.
+Raccoon AI is a general AI agent with its own computer. You give it a task and it gets the work done.
 
-Lately I've been working on our new agent runtime, getting it into production and moving existing conversations over to it, along with rewind and fork for sessions.
+I work on our new agent runtime and the features built on it: web apps, slide decks, documents, spreadsheets, design and research. A few of them are below.
 
 <p>
 <a href="https://raccoonai.tech/apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-apps.dark.webp"><img src="assets/bt-apps.light.webp" width="66%" alt="Web apps. Describe an app. Watch it come alive."></picture></a>
@@ -26,10 +26,4 @@ Lately I've been working on our new agent runtime, getting it into production an
 <a href="https://raccoonai.tech/workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bt-workspace.dark.webp"><img src="assets/bt-workspace.light.webp" width="32.5%" alt="The workspace. Everything it makes, open beside the conversation."></picture></a>
 </p>
 
-I have merged more than 400 pull requests into Raccoon since January 2025. My part includes the first agent engine, the tools that make slides, documents and spreadsheets, the connectors, and the move to Google Cloud.
-
-Try it at [raccoonai.tech](https://raccoonai.tech), or from a terminal:
-
-```sh
-curl -fsSL https://raccoonai.tech/install.sh | sh
-```
+You can try it at [raccoonai.tech](https://raccoonai.tech).
